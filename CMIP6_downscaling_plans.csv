@@ -22,11 +22,11 @@ AFR-18,ULL,J.C. Perez / A. Gonzalez,WRF461U,MPI-ESM1-2-HR,r1i1p1f1,historical,ru
 AFR-18,ULL,J.C. Perez / A. Gonzalez,WRF461U,MPI-ESM1-2-HR,r1i1p1f1,ssp370,planned,2027-04,#CORDEX-CORE
 AFR-18,BCCR,O. Gokturk / S. Sobolowski,WRF461U,NorESM2-MM,r1i1p1f1,historical,planned,2027-02,#CORDEX-CORE
 AFR-18,BCCR,O. Gokturk / S. Sobolowski,WRF461U,NorESM2-MM,r1i1p1f1,ssp370,planned,2027-02,#CORDEX-CORE
-AFR-25,DMI,S. Nangombe,HCLIM46-ALADIN,ERA5,,evaluation,completed,2026-11,
-AFR-25,DMI,S. Nangombe,HCLIM46-ALADIN,MPI-ESM1-2-HR,r1i1p1f1,historical,completed,2026-11,
-AFR-25,DMI,S. Nangombe,HCLIM46-ALADIN,MPI-ESM1-2-HR,r1i1p1f1,ssp370,running,2027-01,
-AFR-25,DMI,S. Nangombe,HCLIM46-ALADIN,NorESM2-MM,r1i1p1f1,historical,completed,2026-11,
-AFR-25,DMI,S. Nangombe,HCLIM46-ALADIN,NorESM2-MM,r1i1p1f1,ssp370,running,2027-01,
+AFR-25,HCLIMcom-DMI,S. Nangombe,HCLIM46-ALADIN,ERA5,,evaluation,completed,2026-11,
+AFR-25,HCLIMcom-DMI,S. Nangombe,HCLIM46-ALADIN,MPI-ESM1-2-HR,r1i1p1f1,historical,completed,2026-11,
+AFR-25,HCLIMcom-DMI,S. Nangombe,HCLIM46-ALADIN,MPI-ESM1-2-HR,r1i1p1f1,ssp370,running,2027-01,
+AFR-25,HCLIMcom-DMI,S. Nangombe,HCLIM46-ALADIN,NorESM2-MM,r1i1p1f1,historical,completed,2026-11,
+AFR-25,HCLIMcom-DMI,S. Nangombe,HCLIM46-ALADIN,NorESM2-MM,r1i1p1f1,ssp370,running,2027-01,
 AFR-25,HCLIMcom-SMHI,F. Wang,HCLIM46-ALADIN,EC-Earth3-Veg,r1i1p1f1,historical,completed,2026-10,
 AFR-25,HCLIMcom-SMHI,F. Wang,HCLIM46-ALADIN,EC-Earth3-Veg,r1i1p1f1,ssp370,completed,2026-10,
 ANT-12,BAS,A. Orr,MetUM,ERA5,,evaluation,completed,2025-04,
