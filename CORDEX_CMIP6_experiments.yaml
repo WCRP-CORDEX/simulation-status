@@ -30,6 +30,9 @@ EUR-12:
     description: >
       The EURO-CORDEX balanced matrix experiment comprises simulations filling a
       GCM-RCM-SSP combination matrix with a fractional factorial design.
+    source_id_map:
+      ICON-CLM-202407-1-1: ICON-CLM-202407-1-1/2
+      ICON-CLM-202407-1-2: ICON-CLM-202407-1-1/2
 
   EURcoupled:
     title: Coupled simulations

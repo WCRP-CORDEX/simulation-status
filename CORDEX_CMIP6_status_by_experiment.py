@@ -67,6 +67,11 @@ for domain_id in domain_ids:
     collapse_institutions = tconf['collapse_institutions'] if 'collapse_institutions' in tconf else collapse_institutions
     collapse_resolutions = tconf['collapse_resolutions'] if 'collapse_resolutions' in tconf else False
     
+    # Apply source_id_map if defined
+    if 'source_id_map' in tconf:
+      df = df.copy()
+      df['source_id'] = df['source_id'].map(lambda x: tconf['source_id_map'].get(x, x))
+    
     df = df.assign(htmlstatus=pd.Series('<span sort="' + df.driving_experiment_id +'" class="' + df.status + '">' + df.driving_experiment_id + '</span>', index=df.index))
     df = df.assign(model_id=pd.Series(df.institution_id + '_' + df.source_id, index=df.index))
     
